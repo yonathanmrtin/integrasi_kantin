@@ -1,0 +1,11 @@
+<?php
+// Database Configuration
+define('DB_HOST', 'localhost');
+define('DB_USER', 'username_database_anda');
+define('DB_PASS', 'password_database_anda');
+define('DB_NAME', 'nama_database_anda');
+
+// Fonnte API Configuration
+define('WA_TOKEN', 'ISI_DENGAN_TOKEN_FONNTE_ANDA');
+define('WA_TARGET', '628123456789'); // Nomor tujuan awal dengan kode negara
+?>
